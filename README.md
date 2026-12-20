@@ -4,9 +4,9 @@
 | --- | --- |
 | About | `_pages/about.md`, `_data/socials.yml`, `assets/img/prof_pic.jpg` |
 | Teaching | `_pages/teaching.md` |
-| Research | `_pages/research.md` lists `@article` entries from `_bibliography/papers.bib` |
+| Research | `_pages/research.md` lists journal articles and arXiv preprints from `_bibliography/papers.bib` |
 
-Add journal papers as `@article` with their publication year, month and DOI. Drafts and preprints stored as `@misc` stay off the page.
+Add journal papers as `@article` with their publication year, month and DOI. Add arXiv preprints as `@misc` with an `arxiv` field containing the identifier. Other `@misc` entries stay off the page.
 
 The site uses the standard al-folio About and Page layouts. The old `/publications/` and `/cv/` links lead to Research and the PDF.
 
