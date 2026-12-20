@@ -8,7 +8,7 @@
 
 Add journal papers as `@article` with their publication year, month and DOI. Drafts and preprints stored as `@misc` stay off the page.
 
-All three pages share `_layouts/academic.liquid`. The old `/publications/` and `/cv/` links lead to Research and the PDF.
+The site uses the standard al-folio About and Page layouts. The old `/publications/` and `/cv/` links lead to Research and the PDF.
 
 ## Preview and publish
 
