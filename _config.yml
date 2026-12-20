@@ -8,9 +8,7 @@ middle_name: "(Jimmy)"
 last_name: Ma
 contact_note: >
   The best way to reach me is by email.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD student in Statistical Sciences at the University of Toronto. Research interests include
-  statistical imaging, robust statistics, frequentist inference for Bayesian estimators, and psychometrics.
+description: "PhD student in Statistical Sciences at the University of Toronto. Research interests include statistical imaging, robust statistics, frequentist inference for Bayesian estimators, and psychometrics."
 footer_text: >
   PhD Student, Department of Statistical Sciences, University of Toronto.
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> and hosted on GitHub Pages.
@@ -238,6 +236,8 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - requirements.txt
+  - test/
   - gems/
   - migrations/
   - vendor
