@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jimmy-ma.com/sitemap.xml
