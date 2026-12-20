@@ -1,20 +1,16 @@
 ---
-layout: page
+layout: null
 permalink: /publications/
-title: Publications
-description: Peer-reviewed articles, preprints, and working papers. An asterisk (*) denotes equal contribution.
-nav: true
-nav_order: 3
+sitemap: false
 ---
-
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Research | {{ site.title }}</title>
+    <link rel="canonical" href="{{ '/research/' | absolute_url }}">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ '/research/' | relative_url }}">
+  </head>
+  <body><a href="{{ '/research/' | relative_url }}">Research</a></body>
+</html>

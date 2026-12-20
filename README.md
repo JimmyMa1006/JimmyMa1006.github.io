@@ -1,35 +1,17 @@
-# Junjie (Jimmy) Ma — Academic Website
+# [Junjie (Jimmy) Ma](https://jimmy-ma.com)
 
-Personal academic website of Junjie (Jimmy) Ma, built with the open-source [al-folio](https://github.com/alshedivat/al-folio) Jekyll template and published with GitHub Pages at <https://jimmy-ma.com>.
+| Page | Source |
+| --- | --- |
+| About | `_pages/about.md`, `_data/socials.yml`, `assets/img/prof_pic.jpg` |
+| Teaching | `_pages/teaching.md` |
+| Research | `_pages/research.md` lists `@article` entries from `_bibliography/papers.bib` |
 
-## Editing the site
+Add journal papers as `@article` with their publication year, month and DOI. Drafts and preprints stored as `@misc` stay off the page.
 
-- **About / homepage:** `_pages/about.md`
-- **Research:** `_pages/research.md`
-- **Publications:** add BibTeX entries to `_bibliography/papers.bib`
-- **Teaching:** `_pages/teaching.md`
-- **CV:** edit `_data/cv.yml`; replace `assets/pdf/JunjieMa_CV.pdf` for the downloadable PDF
-- **Social links:** `_data/socials.yml`
-- **Site title, description, URL:** `_config.yml`
-- **Photo:** `assets/img/prof_pic.jpg`
+All three pages share `_layouts/academic.liquid`. The old `/publications/` and `/cv/` links lead to Research and the PDF.
 
-## Publishing
+## Preview and publish
 
-Push changes to the `main` branch. The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the site and publishes the result to the `gh-pages` branch. GitHub Pages serves that branch at the custom domain `jimmy-ma.com` (configured through the `CNAME` file and the repository's Pages settings).
+Run `bundle install`, `npm ci` and `bundle exec jekyll serve` to preview locally. Pushing site changes to `main` builds the site and publishes it to `gh-pages` through GitHub Actions. Keep `CNAME` set to `jimmy-ma.com`.
 
-Do not edit the `gh-pages` branch directly; it is overwritten on every deployment.
-
-## Local preview
-
-With Ruby 3.x and Bundler installed:
-
-```bash
-bundle install
-bundle exec jekyll serve
-```
-
-Then open <http://127.0.0.1:4000>.
-
-## License
-
-The al-folio template is MIT-licensed (see `LICENSE`). Site content © Junjie (Jimmy) Ma.
+Built with [al-folio](https://github.com/alshedivat/al-folio) under the [MIT license](LICENSE). Site content © Junjie (Jimmy) Ma.
