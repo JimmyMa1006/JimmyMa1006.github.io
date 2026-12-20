@@ -1,30 +1,21 @@
 ---
-layout: page
-permalink: /teaching/
+layout: academic
 title: Teaching
-description: Teaching assistantships and recognition at the University of Toronto.
+permalink: /teaching/
 nav: true
-nav_order: 4
+nav_order: 1
+description: Courses supported as a teaching assistant at the University of Toronto.
 ---
 
-I have served as a teaching assistant for theory and applied statistics courses at the University of Toronto since my third year of undergraduate studies. My responsibilities have included leading tutorials, grading assignments and exams, and holding office hours.
-
-**CMS Teaching Assistant Award (2024)** — faculty-nominated award for outstanding teaching in STAD37 (Multivariate Analysis) and STAB57 (Introduction to Statistics).
-
-## Courses supported
-
-| Course | Title | Terms | Role |
-|:--|:--|:--|:--|
-| STA457/STA2202 | Time Series Analysis | Fall 2024 | Grading, office hours |
-| STA302 | Methods of Data Analysis I | Winter 2025; Fall 2026 | Grading, office hours |
-| STA303 | Methods of Data Analysis II | Winter 2027 | Grading, office hours |
-| STAD37 | Multivariate Analysis | Fall 2024; Fall 2026 | Grading, office hours |
-| STAD70 | Statistics and Finance II | Winter 2025 | Grading |
-| STAC63 | Applied Stochastic Processes | Winter 2025 | Grading, office hours |
-| STAC53 | Applied Data Collection | Fall 2023 | Tutorials, grading, office hours |
-| STAC51 | Categorical Data Analysis | Fall 2023; Winter 2024; Winter 2025 | Tutorials, grading, office hours |
-| STAB57 | Introduction to Statistics | Fall 2023, Fall 2024; Winter 2024, Winter 2025 | Tutorials, grading, office hours |
-| STAB22 | Statistics I | Winter 2023; Winter 2024 | Tutorials, grading, office hours |
-| CTL | Mathematics & Statistics Helping Center | 2024–2025; 2026–2027 | Office hours |
-
-At UTSC, I was responsible for all statistics-related courses offered at the CTL Mathematics & Statistics Helping Center.
+<dl class="course-list" aria-label="{{ page.description }}">
+  <div><dt>STA302</dt><dd>Methods of Data Analysis I</dd></div>
+  <div><dt>STA303</dt><dd>Methods of Data Analysis II</dd></div>
+  <div><dt>STA457 / STA2202</dt><dd>Time Series Analysis</dd></div>
+  <div><dt>STAB22</dt><dd>Statistics I</dd></div>
+  <div><dt>STAB57</dt><dd>Introduction to Statistics</dd></div>
+  <div><dt>STAC51</dt><dd>Categorical Data Analysis</dd></div>
+  <div><dt>STAC53</dt><dd>Applied Data Collection</dd></div>
+  <div><dt>STAC63</dt><dd>Applied Stochastic Processes</dd></div>
+  <div><dt>STAD37</dt><dd>Multivariate Analysis</dd></div>
+  <div><dt>STAD70</dt><dd>Statistics and Finance II</dd></div>
+</dl>
