@@ -71,26 +71,37 @@
     font-size: .9375rem;
     margin: .25rem 1rem 0 0;
     padding: .15rem 0;
-    border: none;
+    border: none !important;
     background: none;
-    color: var(--global-theme-color);
-    text-decoration: underline;
-    text-underline-offset: .18em;
+    color: var(--global-theme-color) !important;
+    text-decoration: none;
   }
   footer.sticky-bottom { background: transparent; color: var(--global-text-color-light); font-size: .875rem; }
-  footer.sticky-bottom .container { padding-top: 1rem; border-top: 1px solid var(--global-divider-color); }
+  .academic .bibliography .links a.btn:hover { text-decoration: underline; }
+  .mobile-links { display: none; }
   @media (max-width: 640px) {
     body > .container.mt-5 { margin-top: 2rem !important; padding-inline: 1.25rem; }
-    #navbar .navbar-toggler, #navbar .navbar-brand { display: none; }
-    #navbar #navbarNav { display: flex !important; justify-content: center; }
-    #navbar .navbar-nav { width: 100%; flex-direction: row; align-items: center; justify-content: space-between; gap: 0; }
+    body > header { display: none; }
+    .mobile-links {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 1030;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      height: 3.5rem;
+      background: var(--global-bg-color);
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+    .mobile-links a { color: var(--global-text-color); padding: .75rem .4rem; }
+    .mobile-links a[aria-current] { color: var(--global-theme-color); font-weight: 600; text-decoration: underline; text-underline-offset: .4em; }
     .intro { display: flex; flex-direction: column-reverse; gap: 1.25rem; }
     .intro img { width: 8.25rem; }
     .intro h1 { text-align: center; margin-bottom: 1.25rem; }
     .course-list > div { grid-template-columns: 5.7rem 1fr; gap: .6rem; line-height: 1.5; }
     .course-list dt { font-size: 1rem; }
   }
-</style> <main class="academic"> <h1>Research</h1> <div class="publications" aria-label="Journal publications"> <ol class="bibliography"> <li> <div class="row"> <div id="cheung2026weeks" class="col-sm-10"> <div class="title">Weeks alive and out of hospital among adult ECMO survivors: a multicentre registry-based study</div> <div class="author"> Emmanuel Hei-Lok Cheung, April Ip, <em>Junjie Ma</em>, Qi-Man Shi, Grace Sin-Man Lam, and <span class="more-authors" title="click to view 16 more authors" onclick=" var element=this; element.setAttribute('title', ''); var more_authors_text=element.textContent == '16 more authors' ? 'Hoi-Ping Shum, Dominic So, Yu-Yeung Yip, George Wing-Yiu Ng, Ka Ming Kwok, Steven K. H. Ling, Calvin Yuk Wang Tam, Tammy Sin-Kwan Ma, Wallace Chun-Wai Ngai, Jacky Y. Suen, Simon Wai-Ching Sin, Shannon M. Fernando, Carol L. Hodgson, Eddy Fan, Peter Tanuseputro, Pauline Yeung Ng' : '16 more authors'; var cursorPosition=0; var textAdder=setInterval(function(){ element.innerHTML = more_authors_text.substring(0, cursorPosition + 1); if (++cursorPosition == more_authors_text.length){ clearInterval(textAdder); } }, '10'); ">16 more authors</span> </div> <div class="periodical"> <em>Critical Care</em>, Oct 2026 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1186/s13054-026-06388-w" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">cheung2026weeks</span><span class="p">,</span>
+</style> <nav class="mobile-links" aria-label="Main"> <a href="/">About</a> <a href="/teaching/">Teaching</a> <a href="/research/" aria-current="page">Research</a> </nav> <main class="academic"> <h1>Research</h1> <div class="publications" aria-label="Journal publications"> <ol class="bibliography"> <li> <div class="row"> <div id="cheung2026weeks" class="col-sm-10"> <div class="title">Weeks alive and out of hospital among adult ECMO survivors: a multicentre registry-based study</div> <div class="author"> Emmanuel Hei-Lok Cheung, April Ip, <em>Junjie Ma</em>, Qi-Man Shi, Grace Sin-Man Lam, and <span class="more-authors" title="click to view 16 more authors" onclick=" var element=this; element.setAttribute('title', ''); var more_authors_text=element.textContent == '16 more authors' ? 'Hoi-Ping Shum, Dominic So, Yu-Yeung Yip, George Wing-Yiu Ng, Ka Ming Kwok, Steven K. H. Ling, Calvin Yuk Wang Tam, Tammy Sin-Kwan Ma, Wallace Chun-Wai Ngai, Jacky Y. Suen, Simon Wai-Ching Sin, Shannon M. Fernando, Carol L. Hodgson, Eddy Fan, Peter Tanuseputro, Pauline Yeung Ng' : '16 more authors'; var cursorPosition=0; var textAdder=setInterval(function(){ element.innerHTML = more_authors_text.substring(0, cursorPosition + 1); if (++cursorPosition == more_authors_text.length){ clearInterval(textAdder); } }, '10'); ">16 more authors</span> </div> <div class="periodical"> <em>Critical Care</em>, Oct 2026 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1186/s13054-026-06388-w" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">cheung2026weeks</span><span class="p">,</span>
   <span class="na">title</span> <span class="p">=</span> <span class="s">{Weeks alive and out of hospital among adult ECMO survivors: a multicentre registry-based study}</span><span class="p">,</span>
   <span class="na">author</span> <span class="p">=</span> <span class="s">{Cheung, Emmanuel Hei-Lok and Ip, April and Ma, Junjie and Shi, Qi-Man and Lam, Grace Sin-Man and Shum, Hoi-Ping and So, Dominic and Yip, Yu-Yeung and Ng, George Wing-Yiu and Kwok, Ka Ming and Ling, Steven K. H. and Tam, Calvin Yuk Wang and Ma, Tammy Sin-Kwan and Ngai, Wallace Chun-Wai and Suen, Jacky Y. and Sin, Simon Wai-Ching and Fernando, Shannon M. and Hodgson, Carol L. and Fan, Eddy and Tanuseputro, Peter and Ng, Pauline Yeung}</span><span class="p">,</span>
   <span class="na">journal</span> <span class="p">=</span> <span class="s">{Critical Care}</span><span class="p">,</span>
