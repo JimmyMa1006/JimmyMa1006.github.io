@@ -1,0 +1,134 @@
+cv:
+  name: Junjie (Jimmy) Ma
+  label: PhD Student in Statistical Sciences
+  email: junjie.ma@mail.utoronto.ca
+  location: Toronto, ON, Canada
+  website: https://jimmy-ma.com
+  summary: >
+    PhD student in the Department of Statistical Sciences at the University of Toronto.
+    Research interests include statistical imaging, robust statistics, frequentist inference
+    for Bayesian estimators, and psychometrics, with interdisciplinary applications in
+    public health and psychology.
+
+  sections:
+    Education:
+      - institution: University of Toronto
+        url: https://www.statistics.utoronto.ca/
+        area: Statistical Sciences
+        studyType: Doctor of Philosophy
+        start_date: "2026"
+        end_date: "2030"
+        highlights:
+          - "Supervisors: Prof. Nancy Reid and Prof. Jun Young Park"
+          - "Research interests: statistical imaging; robust statistics; frequentist inference for Bayesian estimators; psychometrics; interdisciplinary research in public health and psychology"
+          - "Expected completion: 2030"
+
+      - institution: University of Toronto
+        url: https://www.statistics.utoronto.ca/
+        area: Statistical Science
+        studyType: Master of Science
+        date: "2025"
+        highlights:
+          - "GPA: 4.0/4.0 (A+ in all courses taken)"
+          - "Sole recipient of the DoSS MSc Academic Achievement Award for the best performance"
+          - "Work-study supervisor: Prof. Feng Ji"
+
+      - institution: University of Toronto
+        url: https://www.statistics.utoronto.ca/
+        area: Statistics
+        studyType: Honours Bachelor of Science
+        date: "2024"
+        highlights:
+          - "High Distinction; averaged about 96% in the last two years"
+          - "Senior Reading Project: Brownian Motion and Potential Theory ([report](/assets/pdf/Brownian_Motion_Potential_Theory_Report.pdf))"
+          - "Advisor: Prof. Ting Kam Leonard Wong"
+
+      - institution: The University of Hong Kong
+        area: Biostatistics and Epidemiology
+        studyType: Summer Research Programme
+        date: "2025"
+        highlights:
+          - "Selected as one of 82 participants from 1,800 global applicants"
+
+      - institution: Hangzhou Foreign Languages School
+        studyType: High School Diploma
+        date: "2020"
+
+    Experience:
+      - company: University of Toronto
+        position: Graduate Research Assistant
+        location: Toronto, ON, Canada
+        summary: "Advisor: Prof. Feng Ji — Psychometrics and Responsible AI at OISE"
+        highlights:
+          - "Worked on tutorials for Targeted Learning and the Bayesian Infinitesimal Jackknife for Bayesian GLMs, and contributed to its R package BayesModPoisson."
+          - "Worked on Concrete Relaxation in Stan for mixture models."
+
+      - company: The University of Hong Kong — LKS Faculty of Medicine
+        position: Research Officer
+        summary: "Supervisor: Prof. Peter Tanuseputro"
+        highlights:
+          - "Worked as a biostatistician on data analysis, visualization, results interpretation, and paper writing."
+          - "Collaborated closely with doctors from Queen Mary Hospital."
+
+      - company: University of Toronto
+        position: Undergraduate Research Assistant
+        summary: "Advisor: Prof. So-hee Kang"
+        highlights:
+          - "Proposed new weakly informative priors on Bayesian models estimating diagnostic sensitivity and specificity."
+          - "Built hierarchical models with the proposed (hyper)prior to analyze the performance of rats as an innovative approach to diagnosing tuberculosis in Africa."
+
+      - company: Caitong Securities Co., Ltd.
+        position: Quantitative Research Intern
+        summary: "Summer 2024 (June–August)"
+
+    Awards:
+      - title: "UBC’s Premier (4yr) PhD Fellowship (Declined)"
+        date: "2026"
+        awarder: University of British Columbia
+        summary: "Four-year PhD fellowship."
+
+      - title: DoSS MSc Academic Achievement Award
+        date: "2025"
+        awarder: Department of Statistical Sciences, University of Toronto
+        summary: "One master’s student with the highest performance."
+
+      - title: HKU Summer Research Scholarship (SRP2025)
+        date: "2025"
+        awarder: The University of Hong Kong
+        summary: "Scholarship and accommodation allowance up to HK$20,000."
+
+      - title: CMS Teaching Assistant Award
+        date: "2024"
+        awarder: University of Toronto
+        summary: "Faculty-nominated award for outstanding teaching in statistics."
+
+      - title: Dean’s List Scholar
+        date: "2021"
+        awarder: University of Toronto
+
+    Teaching Experience:
+      - label: Teaching Assistant
+        details: "University of Toronto, 2023–present. Tutorials, grading, and office hours for undergraduate and graduate courses in statistics."
+
+    Presentations:
+      - label: Poster Presentation
+        details: "Flexible Standard Error Estimation of Bayesian Generalized Linear Models under Misspecified Variances. IMPS 2026, Yonsei University, Seoul, South Korea (2026)."
+
+    Skills:
+      - name: Programming and computing
+        keywords:
+          - R
+          - Python
+          - SQL
+          - SAS
+          - Excel
+          - LaTeX
+      - name: Packages and tools
+        keywords:
+          - ggplot2
+          - PyTorch
+          - TensorFlow
+          - tmle
+          - SuperLearner
+          - Stan
+          - pandas

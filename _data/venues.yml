@@ -1,0 +1,17 @@
+"Critical Care":
+  url: https://ccforum.biomedcentral.com/
+  color: "#8a1538"
+
+"BMJ Open":
+  url: https://bmjopen.bmj.com/
+  color: "#1b5e8c"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"Submitted":
+  color: "#6b7280"
+
+"Working Paper":
+  color: "#6b7280"
