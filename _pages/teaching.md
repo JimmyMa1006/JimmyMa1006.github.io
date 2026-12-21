@@ -6,6 +6,8 @@ nav: true
 nav_order: 1
 ---
 
+I have served as a teaching assistant for the following courses.
+
 | Course | Title |
 |:--|:--|
 | STA302 | Methods of Data Analysis I |
